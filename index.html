@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="styles.css">
+    <title>CozaStore</title>
+	<style>
+	@media (max-width: 992px) {
+
+    header {
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+        text-align: center;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        width: 100%;
+        padding: 10px 0;
+    }
+
+    .navbar ul li {
+        margin: 8px;
+    }
+
+    .text {
+        position: static;
+        text-align: center;
+        margin: 30px 0;
+        line-height: normal;
+    }
+
+    .text h1 {
+        font-size: 28px;
+    }
+
+    .text p {
+        font-size: 50px;
+    }
+
+    section {
+        flex-wrap: wrap;
+    }
+
+    section .card {
+        width: 80%;
+        margin: 10px auto;
+    }
+
+    .text2 ul {
+        flex-wrap: wrap;
+        width: 100%;
+    }
+
+    .text2 ul li {
+        font-size: 18px;
+        padding: 8px;
+    }
+
+    .container .product-card {
+        width: 40%;
+    }
+
+    footer {
+        flex-wrap: wrap;
+        height: auto;
+        text-align: center;
+        justify-content: center;
+        padding-bottom: 40px;
+    }
+
+    .fot1, .fot2, .fot3, .fot4 {
+        margin: 20px;
+    }
+
+    .copy p {
+        margin-top: 10px;
+    }
+}
+
+/* For mobile screens */
+@media (max-width: 600px) {
+
+    header {
+        padding: 10px;
+    }
+
+    .logo img {
+        width: 150px;
+    }
+
+    .navbar ul {
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+
+    .navbar ul li {
+        margin: 5px 0;
+    }
+
+    .icons img {
+        width: 18px;
+    }
+
+    .text h1 {
+        font-size: 22px;
+    }
+
+    .text p {
+        font-size: 35px;
+    }
+
+    .text button {
+        width: 140px;
+        padding: 8px 16px;
+    }
+
+    section .card {
+        width: 90%;
+        height: auto;
+    }
+
+    .container .product-card {
+        width: 80%;
+    }
+
+    .text2 ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .button button {
+        width: 150px;
+        height: 45px;
+        font-size: 16px;
+    }
+
+    footer {
+        flex-direction: column;
+        align-items: center;
+        padding: 30px 0;
+    }
+
+    .fot1, .fot2, .fot3, .fot4 {
+        margin: 10px 0;
+    }
+
+    .fot4 button {
+        width: 120px;
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    .copy p {
+        margin-top: 20px;
+        text-align: center;
+        font-size: 14px;
+    }
+}
+	</style>
+</head>
+<body>
+    <header>
+       <div class="logo">
+         <img src="../shopping-website/images/logo-01.png.webp">
+       </div>
+
+       <div class="navbar">
+         <ul>
+           <li><a href="#">Home</a></li>
+           <li><a href="#">Shop</a></li>
+           <li><a href="#">Features</a></li>
+           <li><a href="#">blog</a></li>
+           <li><a href="#">About</a></li>
+           <li><a href="#">Contact</a></li>
+         </ul>
+       </div>
+
+       <div class="icons">
+        <img src="../shopping-website/images/search-interface-symbol.png">
+        <img src="../shopping-website/images/grocery-store.png">
+        <img src="../shopping-website/images/heart.png">
+       </div>
+
+      </header>
+
+       <div class="text">
+          <h1>Men Collection 2024</h1>
+          <p>New Arrivals</p>
+          <button>Shop Now</button>
+       </div>
+
+       <section>
+        <div class="card">
+          <img src="../shopping-website/images/banner-01.jpg.webp">
+		  <h2 class="a">Women</h2>
+		  <p class="b">Spring 2024</p>
+		 
+        </div>
+
+        <div class="card">
+          <img src="../shopping-website/images/banner-02 (1).jpg">
+		   <h2 class="a">Men</h2>
+		  <p class="b">Spring 2023</p>
+        </div>
+
+        <div class="card">
+          <img src="../shopping-website/images/banner-03.jpg.webp">
+		   <h2 class="a">Accessories</h2>
+		  <p class="b">New Trend 2024</p>
+        </div>
+       </section>
+
+       <h1 style=" font-size:4vmax; font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; padding:10px 30px;">Product Overview</h1>
+       <div class="product">
+        
+       </div>
+
+       <div class="text2">
+         <ul>
+            <a href=""><li>All Products</li></a>
+            <a href=""><li>Women</li></a>
+            <a href=""><li>Men</li></a>
+            <a href=""><li>Bag</li></a>
+            <a href=""><li>Shoes</li></a>
+            <a href=""><li>Watches</li></a>
+         </ul>
+       </div>
+
+  <div class="container">
+    <div class="product-card">
+      <img src="../shopping-website/images/product-01.jpg.webp">
+	  <p>Ruffle shirt</p>
+	  <p>$16.64</p>
+    </div>
+	
+	
+
+    <div class="product-card">
+      <img src="../shopping-website/images/product-02.jpg.webp">
+	  <p>Hershel Supply</p>
+	  <p>$35.65</p>
+    </div>
+
+    <div class="product-card">
+      <img src="../shopping-website/images/product-03.jpg (1).webp">
+	  <p>Only Check Trouser</p>
+	  <p>$20.00</p>
+    </div>
+
+    <div class="product-card">
+      <img src="../shopping-website/images/product-04.jpg.webp">
+	  <p>Classic Trench Coat</p>
+	  <p>$116.10</p>
+    </div>
+
+    <div class="product-card">
+      <img src="../shopping-website/images/product-05.jpg.webp">
+	  <p>Front Pocket Jumper</p>
+	  <p>$10.64</p>
+    </div>
+
+    <div class="product-card">
+      <img src="../shopping-website/images/product-06.jpg.webp">
+	  <p>Classic Watch</p>
+	  <p>$106.64</p>
+    </div>
+
+    <div class="product-card">
+      <img src="../shopping-website/images/product-07.jpg.webp">
+	  <p>Shirt in Stretch Cotton</p>
+	  <p>$20</p>
+    </div>
+
+    <div class="product-card">
+      <img src="../shopping-website/images/product-08.jpg.webp">
+	  <p>Pieces Metallic Printed</p>
+	  <p>$30</p>
+    </div>
+
+    <div class="product-card">
+      <img src="../shopping-website/images/product-09.jpg.webp">
+	  <p>Shoes</p>
+	  <p>$90</p>
+    </div>
+
+    <div class="product-card">
+      <img src="../shopping-website/images/product-10.jpg.webp">
+	  <p>T-shirt in Stripe</p>
+	  <p>$120.30</p>
+    </div>
+
+    <div class="product-card">
+      <img src="../shopping-website/images/product-11.jpg.webp">
+	  <p>Herschel supply</p>
+	  <p>$100.50</p>
+    </div>
+
+    <div class="product-card">
+      <img src="../shopping-website/images/product-12.jpg.webp">
+	  <p>Herschel supply</p>
+	  <p>$50.50</p>
+    </div>
+
+    <div class="product-card">
+      <img src="../shopping-website/images/product-13.jpg.webp">
+	  <p>T-shirt with sleeves</p>
+	  <p>$30</p>
+    </div>
+
+    <div class="product-card">
+      <img src="../shopping-website/images/product-14.jpg.webp">
+	  <p>Pretty Little thing</p>
+	  <p>$10.50</p>
+    </div>
+
+    <div class="product-card">
+      <img src="../shopping-website/images/product-15.jpg.webp">
+	  <p>Mini silver Mesh Watch </p>
+	  <p>$200.50</p>
+    </div>
+
+    <div class="product-card">
+      <img src="../shopping-website/images/product-16.jpg.webp">
+	  <p>Square Neck back</p>
+	  <p>$30.50</p>
+    </div>       
+  </div>    
+
+  <div class="button">
+    <button>LOAD MORE</button>
+	
+	 </div>
+	 
+	<div class="footer">
+		<footer>
+			<div class="fot1">
+				<h5 class="abs">Categories</h5>
+				<a href="#">Women</a>
+				<a href="#">Men</a>
+				<a href="#">Shoes</a>
+				<a href="#">Watches</a>
+				
+			</div>
+			
+			<div class="fot2">
+				<h5 class="abss">Help</h5>
+				<a href="#">Track order</a>
+				<a href="#">Returns</a>
+				<a href="#">Shipping</a>
+				<a href="#">FAQs</a>
+				
+			</div>
+			
+				
+				
+			<div class="fot3">
+				<h5 class="absss">GET IN TOUCH</h5><br />
+				<p>Any questions?Let us now in store at 8th floor<br/><br />
+				379 Hudson St,New York,NY 10089<br /><br />
+				or call us on 0312345667</p>
+			</div>
+			
+			<div class="fot4"> 
+				<h5 class="abssss">NEWSLETTER</h5><br />
+				<p>email@example.com</p>
+				<button>SUBSCRIBE</button>
+				
+			</div>
+			
+			<div class="copy">
+				<p>Copyright©2024Allrightsreserved | This template is made by Umais</p>
+			</div>
+			
+		</footer>
+		
+	</div>
+	
+			
+ 
+</body>
+</html>
